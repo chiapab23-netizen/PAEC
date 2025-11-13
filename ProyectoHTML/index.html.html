@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baloncesto: Pasión y Deporte</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg,#60a5fa 0%, #dbeafe 100%);
+            color: #212849;
+        }
+        header {
+            text-align: center;
+            background: #2563eb;
+            color: #fff;
+            padding: 2rem 1rem 1rem 1rem;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+        header img {
+            width: 90px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .section {
+            max-width: 750px;
+            margin: 32px auto;
+            background: #fff;
+            box-shadow: 0 2px 14px rgba(96,165,250,0.09);
+            padding: 2rem;
+            border-radius: 20px;
+        }
+        .section h2 {
+            color: #2563eb;
+            margin-top: 0;
+        }
+        .section ul {
+            padding-left: 22px;
+        }
+        .jugadores {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+        .jugador {
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-radius: 14px;
+            padding: 1rem;
+            width: 170px;
+            text-align: center;
+            box-shadow: 0 1px 6px rgba(37, 99, 235, 0.09);
+        }
+        .jugador img {
+            width: 60px;
+            border-radius: 50%;
+            margin-bottom: 6px;
+            border: 2px solid #60a5fa;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+        .momentos {
+            width: 200px;
+            border-radius: 15px;
+            box-shadow: 0 2px 8px rgba(96, 165, 250,0.17);
+            margin-bottom: 6px;
+        }
+        .equipos-img, .historia-img, .tipotiro-img {
+            display: block;
+            margin: 0 auto 16px auto;
+            border-radius: 12px;
+            width: 80%;
+            max-width: 370px;
+            box-shadow: 0 2px 12px rgba(37, 99, 235, 0.15);
+        }
+        .curiosidades-list {
+            background: #f0f9ff;
+            color: #2563eb;
+            border-radius: 12px;
+            padding: 1em 1em .5em 1.6em;
+            margin-top: .5em;
+        }
+        .extra-img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(37, 99, 235, 0.09);
+            margin: 10px auto 20px auto;
+            display: block;
+        }
+        .videos-list {
+            background: #e0e7ff;
+            color: #1e40af;
+            border-radius: 12px;
+            padding: 1em 1em .5em 1.6em;
+            margin-top: .8em;
+            font-size: 1.06em;
+        }
+        .videos-list a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .videos-list a:hover {
+            color: #b91c1c;
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            color: #5b7aad;
+            padding: 1.5rem;
+            font-size: 1rem;
+            background: #eef6ff;
+            border-top: 1px solid #e0e7ff;
+        }
+        @media (max-width: 800px) {
+            .section {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .galeria { flex-direction: column; align-items: center;}
+            .momentos { width: 90vw; max-width: 350px;}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://cdn-icons-png.flaticon.com/512/185/185961.png" alt="Baloncesto">
+        <h1>Baloncesto: Pasión y Deporte</h1>
+        <p>
+            Bienvenido a uno de los deportes más emocionantes del mundo: el baloncesto. Súmate al ritmo de la cancha y siente la pasión de este juego.
+        </p>
+    </header>
+
+    <div class="section">
+        <h2>¿Qué es el baloncesto?</h2>
+        <p>
+            El baloncesto es un deporte competitivo que enfrenta a dos equipos de cinco jugadores. Su objetivo es encestar el balón en la canasta rival y sumar puntos. Fue inventado por James Naismith en 1891 y hoy se vive en todas partes del planeta.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Historia del baloncesto</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Naismith1891.jpg" alt="James Naismith" class="historia-img">
+        <p>
+            James Naismith ideó el baloncesto en Springfield, Massachusetts, como alternativa al fútbol para sus estudiantes durante el invierno. En el primer partido, se usaron cestas de duraznos como objetivo y apenas unas cuantas reglas.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Reglas principales</h2>
+        <ul>
+            <li>Se juega en cuatro periodos, de 10 o 12 minutos cada uno.</li>
+            <li>Cada equipo intenta anotar puntos en la canasta rival.</li>
+            <li>No se puede avanzar con el balón sin botar (driblear).</li>
+            <li>Las faltas pueden dar tiros libres al equipo contrario.</li>
+            <li>Al final, el equipo con más puntos es el ganador.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Tipos de tiros en baloncesto</h2>
+        <img src="https://media.istockphoto.com/id/1287190854/es/foto/jugador-de-baloncesto-disparando-salto-en-la-cancha.jpg?s=612x612&w=0&k=20&c=Z74ROhEprAYJAtX4PoWYKfpI_MAvFkhBJwTfgTnP5eQ=" class="tipotiro-img" alt="Tiro salto">
+        <ul>
+            <li><b>Tiro en suspensión:</b> Saltando y lanzando el balón al aro.</li>
+            <li><b>Mate (Dunk):</b> Encestar con fuerza saltando hacia la canasta.</li>
+            <li><b>Lanzamiento de tres puntos:</b> Desde detrás de la línea de 6.75 metros.</li>
+            <li><b>Bandeja:</b> Tiro cercano tras una penetración.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Jugadores famosos</h2>
+        <div class="jugadores">
+            <div class="jugador">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Michael_Jordan_in_2014.jpg" alt="Michael Jordan">
+                <strong>Michael Jordan</strong>
+                <br>
+                <small>El más grande de la historia.</small>
+            </div>
+            <div class="jugador">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/LeBron_James_crop.jpg" alt="LeBron James">
+                <strong>LeBron James</strong>
+                <br>
+                <small>Estrella contemporánea y leyenda viva.</small>
+            </div>
+            <div class="jugador">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Kobe_Bryant_2014.jpg" alt="Kobe Bryant">
+                <strong>Kobe Bryant</strong>
+                <br>
+                <small>Ejemplo de disciplina y talento.</small>
+            </div>
+            <div class="jugador">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Shaquille_O%27Neal_-_2014_%28cropped%29.jpg" alt="Shaquille O'Neal">
+                <strong>Shaquille O'Neal</strong>
+                <br>
+                <small>Dominante en la pintura.</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Equipos legendarios</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Chicago_Bulls_logo.svg" class="equipos-img" alt="Chicago Bulls logo">
+        <ul>
+            <li><b>Chicago Bulls:</b> Época dorada con Michael Jordan.</li>
+            <li><b>Los Angeles Lakers:</b> Campeones y creadores de historia.</li>
+            <li><b>Boston Celtics:</b> Tradición ganadora y grandes títulos.</li>
+            <li><b>Real Madrid:</b> Potencia europea fuera de la NBA.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Galería de grandes momentos</h2>
+        <div class="galeria">
+            <img src="https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Partido de baloncesto" class="momentos">
+            <img src="https://images.pexels.com/photos/270282/pexels-photo-270282.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Atleta en mate" class="momentos">
+            <img src="https://images.pexels.com/photos/733665/pexels-photo-733665.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Baloncesto juvenil" class="momentos">
+        </div>
+    </div>
+
+    <!-- NUEVAS SECCIONES -->
+    <div class="section">
+        <h2>Curiosidades del baloncesto</h2>
+        <ul class="curiosidades-list">
+            <li>La primera pelota usada fue de fútbol.</li>
+            <li>En los inicios, se usaban cestas sin fondo: el balón se recuperaba con una escalera.</li>
+            <li>La NBA se fundó en 1946 como Basketball Association of America.</li>
+            <li>El jugador más alto en la historia de la NBA fue Gheorghe Mureșan (2.31 m).</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>El baloncesto femenino</h2>
+        <img src="https://images.pexels.com/photos/1187435/pexels-photo-1187435.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Baloncesto femenino" class="extra-img">
+        <p>
+            El baloncesto femenino tuvo su primer partido registrado en 1892. Hoy existe la WNBA, liga profesional en Estados Unidos, y múltiples ligas en todos los continentes. Grandes jugadoras como Diana Taurasi y Maya Moore han inspirado generaciones.
+        </p>
+    </div>
+    <div class="section">
+        <h2>El baloncesto en México</h2>
+        <img src="https://www.gob.mx/cms/uploads/article/main_image/96494/6_Baloncesto.jpg" alt="Baloncesto México" class="extra-img">
+        <p>
+            En México, el baloncesto es popular en estados como Chihuahua, Sinaloa y Sonora. El país cuenta con la Liga Nacional de Baloncesto Profesional (LNBP) y su selección nacional ha participado en Mundiales y Juegos Olímpicos.
+        </p>
+    </div>
+
+    <!-- NUEVA SECCIÓN DE VIDEOS -->
+    <div class="section">
+        <h2>Videos recomendados</h2>
+        <ul class="videos-list">
+            <li><a href="https://www.youtube.com/watch?v=d6T-vScqc_U" target="_blank">Documental NBA: 100 años de historia</a></li>
+            <li><a href="https://www.youtube.com/watch?v=_qAavGo9v0k" target="_blank">Las 10 jugadas más increíbles de Michael Jordan</a></li>
+            <li><a href="https://www.youtube.com/watch?v=VZRVbNpK7Gc" target="_blank">Top 50 mejores mates NBA</a></li>
+            <li><a href="https://www.youtube.com/watch?v=HkYZPKRUBtI" target="_blank">Final olímpica Estados Unidos vs España - Pekín 2008</a></li>
+            <li><a href="https://www.youtube.com/watch?v=a7QFaOgB_vg" target="_blank">Momentos inolvidables del baloncesto femenino</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>¿Por qué practicar baloncesto?</h2>
+        <ul>
+            <li>Mejora tu condición física, velocidad y coordinación.</li>
+            <li>Desarrolla el trabajo en equipo y el respeto.</li>
+            <li>Abre amistades y crea recuerdos inolvidables.</li>
+            <li>¡Es divertido y siempre hay algo nuevo por aprender!</li>
+        </ul>
+    </div>
+    <footer>
+        Página creada por Bryan Santiago Chiapa Pichardo.<br>
+    </footer>
+</body>
+</html>
